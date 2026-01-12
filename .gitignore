@@ -1,8 +1,0 @@
-.Rproj.user/
-.Rhistory
-.RData
-.Ruserdata
-*.log
-*.tmp
-*.DS_Store
-__pycache__/
